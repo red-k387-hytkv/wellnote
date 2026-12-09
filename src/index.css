@@ -1,0 +1,49 @@
+:root {
+  font-family: 'Yu Gothic UI', 'Yu Gothic', 'Meiryo', sans-serif;
+  color: #292b28;
+  background: #f7f7f4;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  font-weight: 400;
+
+  --ink: #292b28;
+  --muted: #898a83;
+  --line: #eeeee9;
+  --green: #6d9474;
+  --green-dark: #51785a;
+  --green-pale: #edf4ed;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 300px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  color: inherit;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible {
+  outline: 3px solid #a6c5a9;
+  outline-offset: 3px;
+}
+
+::selection {
+  color: #355b3d;
+  background: #dcebdc;
+}
