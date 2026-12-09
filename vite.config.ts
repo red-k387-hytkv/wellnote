@@ -14,7 +14,7 @@ export default defineConfig({
       manifest: {
         name: 'wellnote — 自分のペースで整える',
         short_name: 'wellnote',
-        description: '体形・食事・運動を記録するウェルネスノート',
+        description: '体形・食事・運動・睡眠を記録するウェルネスノート',
         lang: 'ja',
         theme_color: '#f7f7f4',
         background_color: '#f7f7f4',
